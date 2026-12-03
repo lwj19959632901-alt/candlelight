@@ -1,0 +1,12 @@
+{
+  "name": "candlelight",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A quiet focus timer that burns down like a candle.",
+  "scripts": {
+    "test": "node --test tests/state.test.mjs",
+    "check": "node --check src/state.js && node --check src/storage.js && node --check src/audio.js && node --check src/candle.js && node --check src/app.js && node --check tests/state.test.mjs",
+    "serve": "python -m http.server 8080"
+  }
+}

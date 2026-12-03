@@ -1,0 +1,5 @@
+# Local tooling and OS noise — never publish.
+.mimosa/
+node_modules/
+.DS_Store
+Thumbs.db
